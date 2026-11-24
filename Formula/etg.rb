@@ -3,8 +3,8 @@ class Etg < Formula
 
   desc "Schema-first semantic governance layer for enterprise agents"
   homepage "https://api.entigram.ai"
-  url "https://files.pythonhosted.org/packages/eb/fb/03ad4c3819bdc0f1f63ad807590e29617b73d93b4aa2a25fdadd28aa1607/entigram_ai-2.26.7.tar.gz"
-  sha256 "8b442cb50122e369203da939d436165dcb1f394d890ef5af492c49b296f27c7f"
+  url "https://files.pythonhosted.org/packages/ea/03/83791dd4c7e0e14338c9f77a4440a9e9ec2176c7ef7be68ee3a3b79b7f9d/entigram_ai-2.26.8.tar.gz"
+  sha256 "85acd1d547270e682d631860a80aef6f4a8c3730d29e6a945ec2e973962f9641"
   license "Apache-2.0"
 
   depends_on "cffi"
@@ -36,8 +36,8 @@ class Etg < Formula
   end
 
   resource "charset-normalizer" do
-    url "https://files.pythonhosted.org/packages/33/1c/f41d4e74c28ab327ff3acd36053f7ea506c55872d7a90b0fa71aa3ab0c89/charset_normalizer-3.5.2.tar.gz"
-    sha256 "39de2a259fc954455c57274dc94c79d5842774e1247a016aff30bc0efed0f4ef"
+    url "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz"
+    sha256 "a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff"
   end
 
   resource "click" do
