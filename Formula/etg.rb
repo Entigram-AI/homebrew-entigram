@@ -3,8 +3,8 @@ class Etg < Formula
 
   desc "Schema-first semantic governance layer for enterprise agents"
   homepage "https://api.entigram.ai"
-  url "https://files.pythonhosted.org/packages/2b/ab/e45e4c832b5644f0cac4ea52164043b015f9d86fa053344393debc521a17/entigram_ai-2.26.10.tar.gz"
-  sha256 "826271edb670c78631544829679a66ff4ff80191ad2bada8db8bd24f4fa71740"
+  url "https://files.pythonhosted.org/packages/ac/ef/c03a9bc65f91bae6e4d7dd0c30e359d39ab88aa8e4601f5c124c048e4d70/entigram_ai-2.27.0.tar.gz"
+  sha256 "ca03779720667950f92959aa0f0e14b375f2d452b171e798fd596d699a3e5e89"
   license "Apache-2.0"
 
   depends_on "cffi"
@@ -121,8 +121,8 @@ class Etg < Formula
   end
 
   resource "PyYAML" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "referencing" do
@@ -136,8 +136,8 @@ class Etg < Formula
   end
 
   resource "sse-starlette" do
-    url "https://files.pythonhosted.org/packages/fc/fe/dc5725f402fa77c758f00846eac8b4f6c0f407dcc44b2df60c8d51601a7c/sse_starlette-3.8.0.tar.gz"
-    sha256 "cc5261ce8a4bb397131ea72b41cdc23b570c5aee279b66e08ee5e2a324094b65"
+    url "https://files.pythonhosted.org/packages/e5/74/65d52700401033bd2a0f230f92d909c66e08057a8adbe910acf5ad77bce0/sse_starlette-4.0.1.tar.gz"
+    sha256 "9c17694696fc98f91a5bf2b358c9e2d6c9269e44ad452f4f8feb5c124dcc9e38"
   end
 
   resource "starlette" do
@@ -166,8 +166,8 @@ class Etg < Formula
   end
 
   resource "urllib3" do
-    url "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
-    sha256 "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+    url "https://files.pythonhosted.org/packages/d4/a4/bbf89623456fed491a6620fb1983795ae40d3bdd29baa3816895f4047240/urllib3-2.8.1.tar.gz"
+    sha256 "e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
   end
 
   resource "uvicorn" do
