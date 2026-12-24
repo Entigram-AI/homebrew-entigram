@@ -3,8 +3,8 @@ class Etg < Formula
 
   desc "Schema-first semantic governance layer for enterprise agents"
   homepage "https://api.entigram.ai"
-  url "https://files.pythonhosted.org/packages/ad/3b/73a21312ae4316d7560e53c53e324f6725b48ff806ac8969d7c8de63e0c7/entigram_ai-2.29.0.tar.gz"
-  sha256 "62ee1fc70c2d0c12307a9f2bebfeadaa9255689c6ffdddce5449a0f7e9cc5cf6"
+  url "https://files.pythonhosted.org/packages/3f/5c/7a11954fdbdcbe0e8cb50d2a2624a144980246f202ad9b81daa4d37f6276/entigram_ai-2.29.1.tar.gz"
+  sha256 "26be7ae4bb46fcb005b8e1832e1b0eaad636a009d06a088954f13d6e734e47b6"
   license "Apache-2.0"
 
   depends_on "cffi"
